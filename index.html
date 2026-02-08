@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Family</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("images/family.JPG") center/cover no-repeat;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:50px 20px;
+}
+
+header h1{
+  font-size:3rem;
+  letter-spacing:2px;
+}
+
+header p{
+  margin-top:10px;
+  font-size:1.1rem;
+  opacity:0.9;
+}
+
+.family-section{
+  padding:40px 20px 60px;
+}
+
+.family-grid{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(10px);
+  border-radius:22px;
+  padding:25px 20px;
+  text-align:center;
+  transition:all 0.4s ease;
+}
+
+.card:hover{
+  transform:translateY(-12px) scale(1.03);
+  box-shadow:0 20px 40px rgba(0,0,0,0.45);
+}
+
+.card img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #ffd369;
+  margin-bottom:15px;
+}
+
+.card h3{
+  font-size:1.4rem;
+  margin-bottom:8px;
+}
+
+.card p{
+  font-size:0.95rem;
+  line-height:1.6;
+  opacity:0.9;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:0.9rem;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Our Beautiful Family ❤️</h1>
+  <p>Where life begins and love never ends 💛</p>
+</header>
+
+<section class="family-section">
+  <div class="family-grid">
+
+    <div class="card">
+      <img src="images/father.jpeg" alt="Father">
+      <h3>Father</h3>
+      <p>The pillar of our family.  
+                His strength, discipline, and guidance shape our lives every day.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/mother.jpeg" alt="Mother">
+      <h3>Mother</h3>
+      <p> The heart of our home.  
+                Her love, care, and sacrifices make everything feel complete.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/me.jpg" alt="Me">
+      <h3>Me</h3>
+      <p> A dreamer and learner,  
+          grateful to be part of such a loving and supportive family.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/sister.jpeg" alt="Sister">
+      <h3>Sister</h3>
+      <p>The joy of our family.  
+        Her smile, positivity, and energy bring happiness to everyone.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Our Family • Made with ❤️
+</footer>
+
+</body>
+</html>
